@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import "flowbite/src/themes/default";
+@plugin "flowbite/plugin";
+@source "../node_modules/flowbite";
+
+
+/* default (terang) */
+body {
+    background-color: #ffffff;
+    color: #111827;
+  }
+
+  /* kalau user pakai dark mode di OS/browser */
+  @media (prefers-color-scheme: dark) {
+    body {
+      background-color: #0f172a;
+      color: #e6eef8;
+    }
+    .card { background-color: #0b1220; }
+    .table { background-color: #071226; color: #e6eef8; }
+  }
